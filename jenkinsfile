@@ -51,5 +51,15 @@ pipeline
 				echo 'Build successful'
 			}
 		}		
-      }
-}	
+		
+      
+	
+		stage('Build Success')
+                {
+                        steps
+                        {
+                                echo 'Build successful'
+                        }
+                }
+	}
+}
