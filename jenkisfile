@@ -1,0 +1,59 @@
+pipeline
+{
+	agent any
+	tools
+	{
+		maven 'MAVEN_HOME'
+	}
+	
+	stages
+	{
+		stage('Welcome Stage')
+		{
+			steps
+			{
+				echo 'Welcome to Jenkins Pipeline'
+			}
+		}
+		
+		stage('Clean Stage')
+		{
+			steps
+			{
+				echo 'this is clean stage'
+			}
+		}	
+
+                stage('Clean Success Stage')
+		{
+			steps
+			{
+				echo 'clean success'
+			}
+		}	
+
+		stage('Test Stage')
+		{
+			steps
+			{
+				echo 'test stage'
+			}
+		}		
+
+		stage('Build & Install Stage')
+		{
+			steps
+			{
+				echo 'build stage'
+			}
+		}		
+		
+		stage('Build Success')
+		{
+			steps
+			{
+				echo 'Build successful'
+			}
+		}		
+      }
+}	
