@@ -54,11 +54,11 @@ pipeline
 		
       
 	
-		stage('Build Success')
+		stage('extra stage')
                 {
                         steps
                         {
-                                echo 'Build successful'
+                                echo 'extra message'
                         }
                 }
 	}
